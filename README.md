@@ -11,7 +11,7 @@
 [Jiaxiang Shang]()<sup>2</sup>,
 [Wensen Feng]()<sup>2</sup>,
 [Jing Liao](https://liaojing.github.io/html/index.html)<sup>1</sup><br>
-<sup>1</sup>City University of Hong Kong, <sup>2</sup>Central Media Technology Institute, Huawei
+<sup>1</sup>City University of Hong Kong
 
 ## :star2: Pipeline
 <img src='assets/animus3d_pipeline.png'/>
